@@ -3,39 +3,65 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>User Guide - Metronome+</title>
-    <link rel="stylesheet" href="./assets/apple-docs.css" />
-    <script defer src="./assets/i18n.js"></script>
+    <title>User Guide - SimpleTick</title>
+    <link rel="stylesheet" href="./assets/docs.css" />
+    <script defer src="./assets/docs.js"></script>
   </head>
   <body data-page="guide">
-    <div class="page">
-      <header class="topbar">
-        <div class="topbar-inner">
-          <a class="back-link" data-preserve-lang="1" href="./index.html" data-i18n="backHome"></a>
-          <select id="lang-picker" class="language-picker" aria-label="language selector">
-            <option value="zh-Hans">简体中文</option>
-            <option value="en">English</option>
-            <option value="de">Deutsch</option>
-            <option value="fr">Francais</option>
-            <option value="it">Italiano</option>
-            <option value="ko">한국어</option>
-          </select>
+    <header class="global-nav">
+      <div class="global-nav-inner">
+        <div id="top-brand" class="apple-wordmark">节拍器+</div>
+        <nav id="global-links" class="global-links"></nav>
+      </div>
+    </header>
+
+    <header class="doc-nav">
+      <div class="doc-nav-inner">
+        <div>
+          <span id="doc-title" class="doc-title">节拍器+</span>
+          <span id="doc-subtitle" class="doc-title-sub"></span>
         </div>
-      </header>
-
-      <main class="container">
-        <section class="hero">
-          <h1 data-i18n="guideTitle"></h1>
-          <p data-i18n="guideIntro"></p>
-          <div class="meta" id="updated-date"></div>
-        </section>
-
-        <div id="content-stack" class="stack"></div>
-
-        <div class="footer">
-          <span data-i18n="contactLabel"></span>:
-          <a id="contact-email" href="mailto:augment_idylls.3u@icloud.com"></a>
+        <div class="language-box">
+          <span class="language-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="9"></circle>
+              <path d="M3 12h18"></path>
+              <path d="M12 3c3 3.5 3 14.5 0 18"></path>
+              <path d="M12 3c-3 3.5-3 14.5 0 18"></path>
+            </svg>
+          </span>
+          <span id="language-label">语言</span>
+          <select id="lang-picker" class="language-picker" aria-label="language"></select>
         </div>
+      </div>
+    </header>
+
+    <div class="layout">
+      <aside class="sidebar">
+        <a id="sidebar-back" class="back-link" href="./index.html" data-preserve-lang="1">&lt; 返回文档首页</a>
+        <div id="sidebar-title" class="sidebar-title">使用说明</div>
+        <input id="sidebar-filter" class="sidebar-filter" type="text" placeholder="筛选目录" />
+        <nav id="sidebar-nav"></nav>
+      </aside>
+
+      <main class="main">
+        <div class="main-inner">
+          <section class="hero">
+            <div class="hero-content">
+              <div id="hero-kicker" class="hero-kicker">Guide</div>
+              <h1 id="hero-title">使用说明</h1>
+              <p id="hero-subtitle">覆盖上手流程、稳定性建议、故障排查与反馈模板。</p>
+              <div class="hero-meta">
+                <span id="hero-meta-effective"></span>
+                <span id="hero-meta-updated"></span>
+              </div>
+            </div>
+          </section>
+
+          <div id="article-root"></div>
+        </div>
+
+        <footer id="footer-text" class="footer">如需技术支持，请联系 augment_idylls.3u@icloud.com</footer>
       </main>
     </div>
   </body>
